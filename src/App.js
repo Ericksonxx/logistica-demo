@@ -11,7 +11,6 @@ function Stat({ label, value }) {
 }
 
 export default function App() {
-const ZAPIER_WEBHOOK_URL = "https://hooks.zapier.com/hooks/catch/12363621/umjx82t/";
 
 const onSubmit = async (e) => {
   e.preventDefault();
